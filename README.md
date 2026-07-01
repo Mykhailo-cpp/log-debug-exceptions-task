@@ -2,6 +2,16 @@
 
 A Java console application that simulates a smart home controller managing multiple device types (lights, thermostats, and locks). The application intentionally contains bugs and missing features that you must implement across four tasks.
 
+## Status: [x] All tasks complete
+
+| Task                                                                     | Status |
+|--------------------------------------------------------------------------|-------|
+| Task 1 — Custom Exception Hierarchy                                      | [x] Done |
+| Task 2 — Exception Handling                                              | [x] Done |
+| Task 3 — SLF4J + Logback Logging                                         | [x] Done |
+| Task 4 — Debug & Fix Planted Bugs (all 4)                                | [x] Done |
+| Bonus — Utilize unused created exception classes(DeviceOfflineException) | [x] Done |
+
 ## Prerequisites
 
 - Java 21+
@@ -30,7 +40,7 @@ src/main/java/com/bootcamp/smarthome/
 
 ---
 
-## Task 1 — Custom Exception Hierarchy
+## Task 1 — Custom Exception Hierarchy [x]
 
 Create the following exception classes in a new package `com.bootcamp.smarthome.exception`:
 
@@ -52,7 +62,7 @@ No changes to `Main` are required for this task.
 
 ---
 
-## Task 2 — Exception Handling
+## Task 2 — Exception Handling [x]
 
 Add validation and proper exception throwing to the following methods:
 
@@ -67,7 +77,7 @@ Update `Main` to handle or declare all checked exceptions where needed.
 
 ---
 
-## Task 3 — SLF4J + Logback Logging
+## Task 3 — SLF4J + Logback Logging [x]
 
 - Add a `private static final Logger` field to `HomeController` and `SmartLock` — use **SLF4J** (`org.slf4j.Logger` / `org.slf4j.LoggerFactory`): `private static final Logger logger = LoggerFactory.getLogger(ClassName.class);`
 - Log the following events in `HomeController`:
@@ -82,7 +92,7 @@ Update `Main` to handle or declare all checked exceptions where needed.
 
 ---
 
-## Task 4 — Debug & Fix Planted Bugs
+## Task 4 — Debug & Fix Planted Bugs [x]
 
 The codebase contains four deliberate bugs. Use the debugger and stack traces to find and fix each one.
 
